@@ -48,8 +48,8 @@ export function getOAuthRedirectUrl() {
     }
   }
 
-  // Fallback to configured production web origin
-  return 'https://crack-sql-d2d.netlify.app';
+  // Fallback for non-browser or restricted runtime contexts
+  return typeof window !== 'undefined' ? window.location.origin : '';
 }
 
 /**

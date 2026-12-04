@@ -761,8 +761,7 @@ export function getLinkedInShareCaption({ userName, level, domain }) {
 ✅ 20/20 Production SQL Scenarios Solved
 🚀 Strengthening data engineering thinking, query planning, and problem-solving skills.
 
-Explore Crack SQL by Data To Dashboard:
-https://crack-sql-d2d.netlify.app
+Explore Crack SQL by Data To Dashboard.
 
 #DataEngineering #SQL #PostgreSQL #DataToDashboard #CrackSQL #LifelongLearning`;
 }
