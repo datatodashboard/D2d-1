@@ -7,7 +7,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const distDir = path.resolve(__dirname, '..', 'dist');
 
-test.describe('Netlify Publish Directory (dist/) Static Serving & Launch Verification', () => {
+test.describe('Publish Directory (dist/) Static Serving & Launch Verification', () => {
   let server;
   let baseUrl;
 
@@ -121,7 +121,7 @@ test.describe('Netlify Publish Directory (dist/) Static Serving & Launch Verific
     });
 
     expect(cacheResult.hasActiveWorker).toBe(true);
-    expect(cacheResult.activeCacheName).toBe('crack-sql-v5-netlify');
-    expect(cacheResult.keysAfter).toEqual(['crack-sql-v5-netlify']);
+    expect(cacheResult.activeCacheName).toBe('crack-sql-v6');
+    expect(cacheResult.keysAfter).toEqual(['crack-sql-v6']);
   });
 });

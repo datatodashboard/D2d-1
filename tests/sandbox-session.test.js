@@ -158,6 +158,6 @@ describe('Crack SQL – Sandbox Session / Go Demo Mode Verification Suite', () =
   });
 
   test('6. Service worker cache version is bumped', () => {
-    assert.ok(swJs.includes('crack-sql-v6-netlify'), 'Service worker cache must be bumped to crack-sql-v6-netlify');
+    assert.ok(swJs.includes('crack-sql-v6'), 'Service worker cache must be bumped to crack-sql-v6');
   });
 });
